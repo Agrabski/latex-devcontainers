@@ -1,0 +1,15 @@
+# Installed on top of paper.txt: slides and course material.
+beamer
+beamertheme-metropolis
+pgfopts
+exam
+blindtext
+currfile
+filemod
+dirtree
+tablefootnote
+xifthen
+glossaries
+glossaries-extra
+glossaries-polish
+bookcover

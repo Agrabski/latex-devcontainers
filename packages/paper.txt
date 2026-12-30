@@ -1,0 +1,98 @@
+# Whitelist of TeX Live packages, one per line. Add a package here when a document needs it.
+
+# Tools
+latexmk
+chktex
+latexindent
+biber
+biblatex
+epstopdf
+texcount
+
+# Fonts and encodings
+collection-fontsrecommended
+cm-super
+lm
+tex-gyre
+libertine
+inconsolata
+newtx
+clearsans
+fontawesome
+fontawesome5
+marvosym
+fontspec
+microtype
+
+# Languages
+babel-english
+babel-polish
+collection-langpolish
+csquotes
+
+# Article styles
+ieeetran
+acmart
+llncs
+elsarticle
+
+# Column balancing
+preprint
+sttools
+pbalance
+
+# Layout and text
+caption
+cleveref
+enumitem
+float
+geometry
+lineno
+parskip
+placeins
+ragged2e
+setspace
+soul
+textpos
+titlesec
+todonotes
+ulem
+upquote
+pdfpages
+
+# Tables, maths, algorithms
+booktabs
+makecell
+multirow
+threeparttable
+siunitx
+mathtools
+algorithm2e
+algorithms
+algorithmicx
+
+# References
+natbib
+hyperref
+url
+xurl
+
+# Graphics and listings
+listings
+xcolor
+pgf
+pgfplots
+tcolorbox
+svg
+transparent
+catchfile
+trimspaces
+etoolbox
+
+# Needed by other packages or classes
+ifmtarg
+ifoddpage
+relsize
+zref
+filehook
+footmisc
